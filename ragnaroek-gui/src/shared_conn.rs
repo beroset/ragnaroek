@@ -1,7 +1,7 @@
 //! Implements a shared asynchronous abstraction over a device connection,
 //! which can be used by all tabs without blocking or callback hell.
 
-use std::sync::{mpsc, Arc, Mutex, MutexGuard};
+use std::sync::{mpsc, Arc, Mutex};
 
 use bus::Bus;
 pub use bus::BusReader;
