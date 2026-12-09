@@ -158,7 +158,7 @@ fn process_cmd(cmd: ConnectionRequest) -> bool {
 
 fn process_cmds() {
     loop {
-        let mut sc = SHARED_CONNECTION.lock().unwrap();
+        let sc = SHARED_CONNECTION.lock().unwrap();
         match sc.cmd_chan.try_recv() {
             Ok(cmd) => {
                 drop(sc); // Drop the lock before processing the command
