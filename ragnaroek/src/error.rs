@@ -9,7 +9,7 @@ use std::sync::Arc;
 use odintar::OdinTarError;
 use pit::PitError;
 
-/// Raganroek's top-level error type.
+/// Ragnaroek's top-level error type.
 ///
 /// This is the only error type that public functions of this crate will ever return.
 #[derive(Debug, Clone)]
